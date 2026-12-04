@@ -90,14 +90,14 @@ Computer Engineering · AI-First Development
 
 ### <img src="assets/project-icons/hotedges.svg" width="32" height="32" align="middle" alt="" /> &nbsp; HotEdges
 
-**화면 꼭짓점과 모서리를 함께 쓰는 macOS 핫 엣지 메뉴바 앱**
+**화면 꼭짓점과 모서리를 함께 쓰는 macOS·Windows 핫 엣지 유틸리티**
 
-macOS의 기본 핫 코너(Hot Corners)를 화면의 4개 꼭짓점뿐 아니라 상·하·좌·우 4개 모서리 끝까지 확장한 네이티브 유틸리티입니다.
+화면의 4개 꼭짓점뿐 아니라 상·하·좌·우 4개 모서리 끝까지 핫 존으로 확장한 네이티브 메뉴바/시스템 트레이 앱입니다. macOS와 Windows(설치 파일·포터블)를 모두 지원합니다.
 
-- **8개 영역·다중 모니터** — 꼭짓점 4개와 모서리 4개를 독립 영역으로 분리하고, 모니터 간 공유 경계는 무시해 오작동 방지
-- **키 조합별 다중 규칙** — `⌃ Control`·`⌥ Option`·`⇧ Shift`·`⌘ Command` 조합마다 같은 영역에 서로 다른 동작 등록 및 키 레코더 지원
-- **1:1 오버레이 & 실행 액션** — 실제 화면 위 영역 시각화 오버레이와 함께 Mission Control·단축키 전송·쉘 스크립트(`zsh`)·앱·Apple 단축어·AppleScript 실행 지원
+- **8개 영역·다중 모니터** — 꼭짓점 4개와 모서리 4개를 독립 영역으로 분리하고, Per-Monitor DPI 배율 대응 및 모니터 간 공유 경계 무시로 오작동 방지
+- **키 조합별 다중 규칙** — 수정키(`Ctrl`·`Alt`/`Option`·`Shift`·`Win`/`Command`) 조합마다 같은 영역에 여러 동작 등록 및 키 레코더 지원
+- **1:1 오버레이 & 실행 액션** — 실제 화면 위 클릭 투과 영역 시각화 오버레이와 함께 OS 기본 동작(Mission Control·작업 보기·가상 데스크톱 등)·단축키 전송·스크립트(`zsh`/PowerShell)·앱 실행 지원
 
-**Stack** · Swift 6, SwiftUI + AppKit (`MenuBarExtra`), CoreGraphics, macOS Accessibility API (`macOS 14+`)
+**Stack** · **macOS**: Swift 6, SwiftUI + AppKit (`MenuBarExtra`), CoreGraphics, Accessibility API (`macOS 14+`) · **Windows**: C# (.NET Framework 4.8), WPF, Win32 API (Setup/Portable)
 
 [GitHub ↗](https://github.com/sonic240612/HotEdges)
