@@ -23,7 +23,7 @@ Computer Engineering · AI-First Development
 | Category | Projects |
 | :--- | :--- |
 | **Playground** | [open-survivor](https://github.com/sonic240612/open-survivor) · [LADDER](https://github.com/sonic240612/LADDER) · [TikaTuka](https://github.com/sonic240612/TikaTuka) · [iF](https://github.com/sonic240612/iF) · [beatsync](https://github.com/sonic240612/beatsync) · Mars Panic!!! |
-| **Tools** | [WhereTo?](https://github.com/sonic240612/whereto) · [PixelCircle](https://github.com/sonic240612/pixel-circle) · [ClipView](https://github.com/sonic240612/ClipView) |
+| **Tools** | [WhereTo?](https://github.com/sonic240612/whereto) · [PixelCircle](https://github.com/sonic240612/pixel-circle) · [ClipView](https://github.com/sonic240612/ClipView) · [HotEdges](https://github.com/sonic240612/HotEdges) |
 | **Lab** | [Lodex](https://github.com/sonic240612/Lodex) · [hand-in-hand](https://github.com/sonic240612/hand-in-hand) · [pi-telegram](https://github.com/sonic240612/pi-telegram) · [pi-compact-model](https://github.com/sonic240612/pi-compact-model) |
 | **Life** | [HueWorld](https://github.com/sonic240612/HueWorld) · [zen_pebble](https://github.com/sonic240612/zen_pebble) · [Focus Forest](https://github.com/sonic240612/Focus-Forest) |
 
