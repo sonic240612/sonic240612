@@ -33,20 +33,6 @@ Computer Engineering · AI-First Development
 
 ## Featured Projects
 
-### <img src="assets/project-icons/lodex.svg" width="32" height="32" align="middle" alt="" /> &nbsp; Lodex
-
-**로컬 LLM 기반 데스크톱 AI 에이전트** · 초기 개발
-
-로컬 LLM과 OpenRouter 모델을 연결해 프로젝트의 계획 수립부터 코드 수정·검증까지 수행하는 데스크톱 AI 에이전트입니다.
-
-- **Plan / Build 분리** — 읽기 전용 계획 수립과 권한 설정에 따른 실행을 구분
-- **모델 라우팅·병렬 작업** — Plan·Build·서브에이전트별 모델 선택, Git worktree로 격리된 Build 서브에이전트 실행
-- **확장과 컨텍스트 관리** — Skills·MCP 연동, 대화 압축과 로컬 작업 기록 유지
-
-**Stack** · Tauri + React 데스크톱 UI, Node.js 에이전트 데몬, SQLite 로컬 저장소
-
-[GitHub ↗](https://github.com/sonic240612/Lodex)
-
 ### <img src="assets/project-icons/if.svg" width="32" height="32" align="middle" alt="" /> &nbsp; iF
 
 **AI 캐릭터 채팅 & 인터랙티브 스토리텔링 플랫폼**
@@ -101,3 +87,17 @@ Computer Engineering · AI-First Development
 **Stack** · TypeScript, Node.js, Telegram Bot API, pi Agent SDK
 
 [GitHub ↗](https://github.com/sonic240612/pi-telegram)
+
+### <img src="assets/project-icons/hotedges.svg" width="32" height="32" align="middle" alt="" /> &nbsp; HotEdges
+
+**화면 꼭짓점과 모서리를 함께 쓰는 macOS 핫 엣지 메뉴바 앱**
+
+macOS의 기본 핫 코너(Hot Corners)를 화면의 4개 꼭짓점뿐 아니라 상·하·좌·우 4개 모서리 끝까지 확장한 네이티브 유틸리티입니다.
+
+- **8개 영역·다중 모니터** — 꼭짓점 4개와 모서리 4개를 독립 영역으로 분리하고, 모니터 간 공유 경계는 무시해 오작동 방지
+- **키 조합별 다중 규칙** — `⌃ Control`·`⌥ Option`·`⇧ Shift`·`⌘ Command` 조합마다 같은 영역에 서로 다른 동작 등록 및 키 레코더 지원
+- **1:1 오버레이 & 실행 액션** — 실제 화면 위 영역 시각화 오버레이와 함께 Mission Control·단축키 전송·쉘 스크립트(`zsh`)·앱·Apple 단축어·AppleScript 실행 지원
+
+**Stack** · Swift 6, SwiftUI + AppKit (`MenuBarExtra`), CoreGraphics, macOS Accessibility API (`macOS 14+`)
+
+[GitHub ↗](https://github.com/sonic240612/HotEdges)
