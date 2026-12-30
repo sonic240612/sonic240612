@@ -22,7 +22,7 @@ Computer Engineering · AI-First Development
 
 | Category | Projects |
 | :--- | :--- |
-| **Playground** | [open-survivor](https://github.com/sonic240612/open-survivor) · [LADDER](https://github.com/sonic240612/LADDER) · [TikaTuka](https://github.com/sonic240612/TikaTuka) · [iF](https://github.com/sonic240612/iF) · [beatsync](https://github.com/sonic240612/beatsync) · Mars Panic!!! |
+| **Playground** | [open-survivor](https://github.com/sonic240612/open-survivor) · [LADDER](https://github.com/sonic240612/LADDER) · [TikaTuka](https://github.com/sonic240612/TikaTuka) · [iF](https://github.com/sonic240612/iF) · [beatsync](https://github.com/sonic240612/beatsync) · [PORTHOLE 9 (Demo)](https://sonic240612.itch.io/porthole-9) · Mars Panic!!! |
 | **Tools** | [WhereTo?](https://github.com/sonic240612/whereto) · [PixelCircle](https://github.com/sonic240612/pixel-circle) · [ClipView](https://github.com/sonic240612/ClipView) · [HotEdges](https://github.com/sonic240612/HotEdges) |
 | **Lab** | [Lodex](https://github.com/sonic240612/Lodex) · [hand-in-hand](https://github.com/sonic240612/hand-in-hand) · [pi-telegram](https://github.com/sonic240612/pi-telegram) · [pi-compact-model](https://github.com/sonic240612/pi-compact-model) · [Pi Studio](https://github.com/sonic240612/Pi-Studio) · [ampere-turbo](https://github.com/sonic240612/ampere-turbo) · [pi-openai-compat](https://github.com/sonic240612/pi-openai-compat) |
 | **Life** | [HueWorld](https://github.com/sonic240612/HueWorld) · [zen_pebble](https://github.com/sonic240612/zen_pebble) · [Focus Forest](https://github.com/sonic240612/Focus-Forest) |
@@ -46,6 +46,20 @@ Computer Engineering · AI-First Development
 **Stack** · **macOS**: Swift 6, SwiftUI + AppKit (`MenuBarExtra`), CoreGraphics, Accessibility API (`macOS 14+`) · **Windows**: C# (.NET Framework 4.8), WPF, Win32 API (Setup/Portable)
 
 [GitHub ↗](https://github.com/sonic240612/HotEdges)
+
+### <img src="assets/project-icons/porthole-9.svg" width="32" height="32" align="middle" alt="" /> &nbsp; PORTHOLE 9 (Demo)
+
+**수심 4,000m 심해 탐사 · 장비 성장 도트 게임**
+
+통신과 주 추진기가 멈춘 심해 기지 9호에서 케이블에 매달린 소형 탐사정을 조종해 심해를 탐사하는 2D 도트 게임입니다. 브라우저 데모에서 세 구역·생물 8종·블랙박스 2개를 플레이할 수 있습니다.
+
+- **탐조등·소나·로봇 팔 포획** — 어둠 속을 탐조등으로 비추고 소나 반향을 따라가며 로봇 팔로 생물 표본과 블랙박스를 회수
+- **연구 크레딧 & 장비 성장** — 표본 분석 크레딧으로 광량·파워·케이블·배터리·팔 길이를 강화해 더 깊은 해역까지 탐사 범위 확장
+- **도트 아트 & Csound 사운드** — Aseprite 기반 2D 도트 그래픽과 Csound로 직접 렌더링한 BGM·효과음, 한국어·영어 전환 지원
+
+**Stack** · Godot 4.8 (GDScript), Aseprite, Csound, HTML5 Web Export (itch.io)
+
+[Play Demo (itch.io) ↗](https://sonic240612.itch.io/porthole-9) · Password: `c29uaWMyNDA2MTI=`
 
 ### <img src="assets/project-icons/if.svg" width="32" height="32" align="middle" alt="" /> &nbsp; iF
 
